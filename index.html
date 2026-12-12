@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10152c">
+  <meta name="description" content="FUTUREMIND AI by FAITH~BASE STUDIOS — explore possibilities and understand consequences.">
+  <title>FUTUREMIND AI | FAITH~BASE STUDIOS</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="FutureMind AI home">
+      <span class="brand-mark">FM</span>
+      <span><strong>FUTUREMIND <em>AI</em></strong><small>BY FAITH~BASE STUDIOS</small></span>
+    </a>
+    <div class="top-actions">
+      <span class="status"><i id="statusDot"></i><span id="statusText">Checking AI engine…</span></span>
+      <button class="ghost-btn" id="historyToggle" type="button">History</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span></span> YOUR DECISIONS. MORE PERSPECTIVE.</div>
+      <h1>Think beyond <span>the moment.</span></h1>
+      <p class="hero-copy">Explore possible outcomes before you make your next move. FUTUREMIND AI helps you think through choices — not predict your future or decide for you.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="input-panel panel">
+        <div class="panel-heading">
+          <div><div class="step-label">THE FUTURE SIMULATOR</div><h2>What are you thinking about?</h2></div>
+          <span class="spark">✦</span>
+        </div>
+        <form id="decisionForm">
+          <label for="decision">Describe the decision or situation</label>
+          <textarea id="decision" maxlength="1200" minlength="12" required placeholder="Example: I am considering learning a new skill while continuing my studies. How could I balance both?"></textarea>
+          <div class="counter"><span>Be clear and include the details that matter.</span><span id="charCount">0 / 1200</span></div>
+          <div class="field-row">
+            <div class="field">
+              <label for="timeframe">Time horizon</label>
+              <select id="timeframe">
+                <option value="Short term (next few weeks)">Short term</option>
+                <option value="Medium term (next 3–12 months)" selected>Medium term</option>
+                <option value="Long term (1–5 years)">Long term</option>
+                <option value="Not sure">Not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="priority">What matters most?</label>
+              <select id="priority">
+                <option value="Balanced outcome" selected>Balanced outcome</option>
+                <option value="Learning and growth">Learning & growth</option>
+                <option value="Stability and safety">Stability & safety</option>
+                <option value="Time and wellbeing">Time & wellbeing</option>
+                <option value="Long-term opportunity">Long-term opportunity</option>
+              </select>
+            </div>
+          </div>
+          <button class="primary-btn" id="analyzeBtn" type="submit"><span>Explore possibilities</span><b>↗</b></button>
+          <p class="privacy-note"><span>◇</span> Your decision history is stored in this browser on this device.</p>
+        </form>
+      </div>
+
+      <aside class="side-panel">
+        <div class="mini-panel panel">
+          <div class="mini-icon">✧</div><h3>Three possible paths</h3>
+          <p>Consider optimistic, realistic and challenging possibilities — each with its own drivers and warning signs.</p>
+        </div>
+        <div class="mini-panel panel">
+          <div class="mini-icon">◎</div><h3>Think with clarity</h3>
+          <p>Review risks, opportunities, assumptions and the unknowns that may affect your choice.</p>
+        </div>
+        <div class="quote-panel">
+          <span>THE FUTURE IS NOT FIXED.</span>
+          <p>“A thoughtful decision starts with asking better questions.”</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="loading" class="loading panel hidden" aria-live="polite">
+      <div class="loader"></div><div><strong>Exploring possible outcomes…</strong><p>FUTUREMIND AI is considering different perspectives.</p></div>
+    </section>
+
+    <section id="errorBox" class="error-box hidden" role="alert"></section>
+    <section id="results" class="results hidden" aria-live="polite">
+      <div class="results-head"><div><div class="step-label">YOUR POSSIBILITY REPORT</div><h2>Explore the paths ahead</h2></div><button class="ghost-btn" id="newAnalysis" type="button">New analysis</button></div>
+      <div class="summary-card panel"><span class="result-kicker">DECISION SUMMARY</span><p id="summary"></p></div>
+      <div class="scenario-grid" id="scenarios"></div>
+      <div class="insight-grid">
+        <div class="insight-card panel"><h3>⚑ Risks to consider</h3><ul id="risks"></ul></div>
+        <div class="insight-card panel"><h3>✦ Opportunities</h3><ul id="opportunities"></ul></div>
+        <div class="insight-card panel"><h3>◇ Assumptions</h3><ul id="assumptions"></ul></div>
+        <div class="insight-card panel"><h3>？ Unknowns</h3><ul id="unknowns"></ul></div>
+      </div>
+      <div class="next-card panel"><div><div class="step-label">MOVE FORWARD THOUGHTFULLY</div><h3>Possible next steps</h3></div><ol id="nextSteps"></ol></div>
+      <p class="caution" id="caution"></p>
+      <div class="report-footer"><span>FUTUREMIND AI · FAITH~BASE STUDIOS</span><button class="ghost-btn" id="printReport" type="button">Print report</button></div>
+    </section>
+
+    <section id="historyPanel" class="history-panel panel hidden">
+      <div class="results-head"><div><div class="step-label">YOUR DEVICE</div><h2>Recent explorations</h2></div><button class="ghost-btn" id="closeHistory" type="button">Close</button></div>
+      <div id="historyList" class="history-list"></div>
+      <button class="text-btn" id="clearHistory" type="button">Clear local history</button>
+    </section>
+  </main>
+  <footer><span>FUTUREMIND AI</span><span>Explore Possibilities. Understand Consequences.</span><span>© <span id="year"></span> FAITH~BASE STUDIOS</span></footer>
+</body>
+</html>
