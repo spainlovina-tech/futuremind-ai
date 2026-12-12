@@ -1,0 +1,7 @@
+FUTUREMIND AI — STAGE 6
+Security, Privacy & Launch Preparation
+Owner: FAITH~BASE STUDIOS
+
+This stage adds baseline server-side protections, privacy/terms drafts, and a pre-launch checklist.
+It does not mean the application is deployed, audited, legally compliant in every country, or ready for public users.
+The app still needs real-device testing, cloud-feedback sync, Supabase access-control testing, legal review, production hosting, and account-owner actions.

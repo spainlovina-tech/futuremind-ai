@@ -1,0 +1,17 @@
+FUTUREMIND AI WEBSITE — SIMPLE DEPLOYMENT GUIDE
+
+This folder is the website project. To get a public link:
+1. Create/sign in to GitHub.
+2. Create a new repository called futuremind-ai.
+3. Upload all files and folders inside FUTUREMIND_AI_Dashboard.
+4. Create/sign in to Render.
+5. Select New, then Blueprint, and connect the GitHub repository.
+6. Render uses render.yaml to set up the website.
+7. Add the private GEMINI_API_KEY in Render's Environment settings.
+8. Deploy and wait for the website URL ending in onrender.com.
+9. Open the URL on your phone to test.
+
+Do not share your Gemini API key with anyone or put it in public files.
+If you get stuck at any step, share a screenshot of that step (hide all secret keys), and get help with the next action.
+
+The public link does not exist until these account and deployment steps have been completed by the owner.

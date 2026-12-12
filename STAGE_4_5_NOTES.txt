@@ -1,0 +1,9 @@
+FUTUREMIND AI — STAGE 4 + 5
+Reality Feedback Loop + Personal Intelligence
+
+Brand owner: FAITH~BASE STUDIOS
+Tagline: Explore Possibilities. Understand Consequences.
+
+This package extends the Stage 3 account-enabled dashboard. It includes a local outcome journal and transparent rule-based insight summaries. It does not claim to predict outcomes with certainty or automatically train a model from private user data.
+
+Before production: implement authenticated cloud sync for feedback, conduct security/privacy review, test all flows, and deploy using accounts controlled by the owner.
